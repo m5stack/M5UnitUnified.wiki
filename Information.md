@@ -21,6 +21,7 @@
 - [M5Unit-TOF](https://github.com/m5stack/M5Unit-TOF)
   - UnitToF
   - UnitToF4M
+  - HatToF
 - [M5Unit-WEIGHT](https://github.com/m5stack/M5Unit-WEIGHT)
   - UnitWeightI2C
 - [M5Unit-ANADIG](https://github.com/m5stack/M5Unit-ANADIG)
