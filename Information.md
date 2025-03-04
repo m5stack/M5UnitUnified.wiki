@@ -25,9 +25,12 @@
 - [M5Unit-WEIGHT](https://github.com/m5stack/M5Unit-WEIGHT)
   - UnitWeightI2C
 - [M5Unit-ANADIG](https://github.com/m5stack/M5Unit-ANADIG)
-  - UnitADC
+  - UnitADC v1.1
   - UnitDAC
   - UnitDAC2
+  - HatADC
+  - HatADC v1.1
+  - HatDAC2
 - [M5Unit-COLOR](https://github.com/m5stack/M5Unit-COLOR)
   - UnitColor
 - [M5Unit-THERMO](https://github.com/m5stack/M5Unit-THERMO)
