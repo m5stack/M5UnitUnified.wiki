@@ -35,6 +35,7 @@
   - UnitColor
 - [M5Unit-THERMO](https://github.com/m5stack/M5Unit-THERMO)
   - UnitNCIR
+  - UnitNCIR2
 
 Other units will be added after they are developed and tested.
 
