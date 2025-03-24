@@ -11,6 +11,7 @@
   - UnitAmeter
   - UnitVmeter
   - UnitKmeterISO
+  - UnitDualKmeter
 - [M5Unit-HUB](https://github.com/m5stack/M5Unit-HUB)
   - UnitPaHub2
 - [M5Unit-GESTURE](https://github.com/m5stack/M5Unit-GESTURE)
