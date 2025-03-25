@@ -25,6 +25,7 @@
   - HatToF
 - [M5Unit-WEIGHT](https://github.com/m5stack/M5Unit-WEIGHT)
   - UnitWeightI2C
+  - UnitMiniScales
 - [M5Unit-ANADIG](https://github.com/m5stack/M5Unit-ANADIG)
   - UnitADC v1.1
   - UnitDAC
