@@ -9,3 +9,5 @@
 - [M5Unit-KEYBOARD](https://github.com/m5stack/M5Unit-KEYBOARD)
   - UnitCardKB
   - UnitFacesQWERTY
+- [M5Unit-ENV](https://github.com/m5stack/M5Unit-ENV)
+  - [UnitCO2L](https://github.com/m5stack/M5Unit-ENV/pull/31)
