@@ -11,3 +11,5 @@
   - UnitFacesQWERTY
 - [M5Unit-ENV](https://github.com/m5stack/M5Unit-ENV)
   - [UnitCO2L](https://github.com/m5stack/M5Unit-ENV/pull/31)
+- [M5Unit-INFRARED](https://github.com/m5stack/M5Unit-INFRARED)
+  - UnitTmosPIR
