@@ -39,6 +39,10 @@
   - UnitNCIR
   - UnitNCIR2
   - UnitThermal2
+- [M5Unit-EXTIO](https://github.com/m5stack/M5Unit-EXTIO)
+  - UnitExtIO2
+- [M5Unit-DISTANCE](https://github.com/m5stack/M5Unit-DISTANCE)
+  - UnitUltraSonicI2C
 
 Other units will be added after they are developed and tested.
 
