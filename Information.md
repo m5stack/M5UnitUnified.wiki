@@ -3,6 +3,7 @@
 
 - [M5Unit-ENV](https://github.com/m5stack/M5Unit-ENV)
   - UnitCO2
+  - UnitCO2L
   - UnitENVIII
   - UnitTVOC
   - UnitENVPro
