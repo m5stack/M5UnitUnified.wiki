@@ -44,6 +44,10 @@
   - UnitExtIO2
 - [M5Unit-DISTANCE](https://github.com/m5stack/M5Unit-DISTANCE)
   - UnitUltraSonicI2C
+- [M5Unit-INFRARED](https://github.com/m5stack/M5Unit-INFRARED)
+  - UnitTmosPIR
+- [M5Unit-CRYPTO](https://github.com/m5stack/M5Unit-CRYPTO)
+  - M5Unit-ID
 
 Other units will be added after they are developed and tested.
 
