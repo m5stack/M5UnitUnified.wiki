@@ -5,7 +5,4 @@
 - [M5Unit-KEYBOARD](https://github.com/m5stack/M5Unit-KEYBOARD)
   - UnitCardKB
   - UnitFacesQWERTY
-- [M5Unit-INFRARED](https://github.com/m5stack/M5Unit-INFRARED)
-  - UnitTmosPIR
-- [M5Unit-CRYPTO](https://github.com/m5stack/M5Unit-CRYPTO)
-  - M5Unit-ID
+
