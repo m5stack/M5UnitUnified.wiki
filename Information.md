@@ -24,6 +24,7 @@
   - UnitToF
   - UnitToF4M
   - HatToF
+  - UnitToF90
 - [M5Unit-WEIGHT](https://github.com/m5stack/M5Unit-WEIGHT)
   - UnitWeightI2C
   - UnitMiniScales
