@@ -15,6 +15,7 @@
   - UnitDualKmeter
 - [M5Unit-HUB](https://github.com/m5stack/M5Unit-HUB)
   - UnitPaHub2
+  - UnitPbHub
 - [M5Unit-GESTURE](https://github.com/m5stack/M5Unit-GESTURE)
   - UnitGESTURE
 - [M5Unit-HEART](https://github.com/m5stack/M5Unit-HEART)
