@@ -5,4 +5,12 @@
 - [M5Unit-KEYBOARD](https://github.com/m5stack/M5Unit-KEYBOARD)
   - UnitCardKB
   - UnitFacesQWERTY
-
+- [M5Unit-RGB](https://github.com/m5stack/M5Unit-RGB)
+  - UnitRGB
+  - UnitRGBLED15,29,72,144,288
+  - UnitHex
+  - UnitNeoHex
+  - UnitRGBLEDStrip30,60,120,300
+  - UnitNeco
+  - UnitPuzzle
+  - UnitAtomMatrixRGB
