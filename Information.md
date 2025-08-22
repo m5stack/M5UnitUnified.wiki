@@ -13,6 +13,8 @@
   - UnitVmeter
   - UnitKmeterISO
   - UnitDualKmeter
+  - UnitINA226-10A
+  - UnitINA226-1A
 - [M5Unit-HUB](https://github.com/m5stack/M5Unit-HUB)
   - UnitPaHub2
   - UnitPbHub
