@@ -19,7 +19,7 @@
   - UnitRF433R
 - [M5Unit-DDS](https://github.com/m5stack/M5Unit-DDS/)
   - UnitDDS
-- [M5Unit-Finger](https://github.com/m5stack/M5Unit-FINGER)
+- [M5Unit-FINGER](https://github.com/m5stack/M5Unit-FINGER)
   - UnitFinger
   - HatFinger
   - UnitFinger2
