@@ -103,4 +103,7 @@ See also https://docs.m5stack.com/en/products
 
 Other devices will be added after confirmation of operation.
 
+It should work on other devices as well, but we haven't finished testing all combinations yet.  
+If you encounter any issues with specific combinations, please create an [ISSUE](https://github.com/m5stack/M5UnitUnified/issues).
+
 
