@@ -56,7 +56,7 @@
 - [M5Unit-TUBE](https://github.com/m5stack/M5Unit-TUBE)
   - UnitTubePressure
 - [M5Unit-RF433](https://github.com/m5stack/M5Unit-RF433)
-  - UnitRFF433T
+  - UnitRF433T
   - UnitRF433R
 - [M5Unit-DDS](https://github.com/m5stack/M5Unit-DDS/)
   - UnitDDS
