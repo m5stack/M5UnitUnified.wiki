@@ -22,3 +22,7 @@
   - HackerCap
 - [M5Unit-RFID](https://github.com/m5stack/M5Unit-RFID) **depends on M5Unit-NFC**
   - UnitRFID2
+- [M5Unit-RS485](https://github.com/m5stack/M5Unit-RS485)
+  - UnitRS485
+  - HatRS485
+  - AtomicRS485Base
