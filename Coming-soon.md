@@ -5,6 +5,8 @@
   - [PR](https://github.com/m5stack/M5Unit-ENV/pull/37)
 - [M5Unit-DDS](https://github.com/m5stack/M5Unit-DDS)
   - [PR](https://github.com/m5stack/M5Unit-DDS/pull/2)
+- [M5Unit-RTC](https://github.com/m5stack/M5Unit-RTC)
+  - [PR](https://github.com/m5stack/M5Unit-RTC/pull/5)
 
 ### Currently being revised
 - [M5Unit-RGB](https://github.com/m5stack/M5Unit-RGB)
