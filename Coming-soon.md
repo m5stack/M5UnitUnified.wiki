@@ -1,9 +1,6 @@
 ## Note: The link is posted, but it is 404 because it is unpublished
 
 
-- [M5Unit-KEYBOARD](https://github.com/m5stack/M5Unit-KEYBOARD)
-  - UnitCardKB
-  - UnitFacesQWERTY
 - [M5Unit-RGB](https://github.com/m5stack/M5Unit-RGB)
   - UnitRGB
   - UnitRGBLED15,29,72,144,288
