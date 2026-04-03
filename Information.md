@@ -1,69 +1,73 @@
 # Supported (Operation confirmed)
 ## Units
 
-- [M5Unit-ENV](https://github.com/m5stack/M5Unit-ENV)
-  - UnitCO2
-  - UnitCO2L
-  - UnitENVIII
-  - UnitTVOC
-  - UnitENVPro
-  - UnitENVIV
-- [M5Unit-METER](https://github.com/m5stack/M5Unit-METER)
-  - UnitAmeter
-  - UnitVmeter
-  - UnitKmeterISO
-  - UnitDualKmeter
-  - UnitINA226-10A
-  - UnitINA226-1A
-- [M5Unit-HUB](https://github.com/m5stack/M5Unit-HUB)
-  - UnitPaHub2
-  - UnitPbHub
-- [M5Unit-GESTURE](https://github.com/m5stack/M5Unit-GESTURE)
-  - UnitGESTURE
-- [M5Unit-HEART](https://github.com/m5stack/M5Unit-HEART)
-  - UnitHeart
-  - HatHeart
-- [M5Unit-TOF](https://github.com/m5stack/M5Unit-TOF)
-  - UnitToF
-  - UnitToF4M
-  - HatToF
-  - UnitToF90
-- [M5Unit-WEIGHT](https://github.com/m5stack/M5Unit-WEIGHT)
-  - UnitWeightI2C
-  - UnitMiniScales
-- [M5Unit-ANADIG](https://github.com/m5stack/M5Unit-ANADIG)
-  - UnitADC v1.1
-  - UnitDAC
-  - UnitDAC2
-  - HatADC
-  - HatADC v1.1
-  - HatDAC2
-- [M5Unit-COLOR](https://github.com/m5stack/M5Unit-COLOR)
-  - UnitColor
-- [M5Unit-THERMO](https://github.com/m5stack/M5Unit-THERMO)
-  - UnitNCIR
-  - UnitNCIR2
-  - UnitThermal2
-- [M5Unit-EXTIO](https://github.com/m5stack/M5Unit-EXTIO)
-  - UnitExtIO2
-- [M5Unit-DISTANCE](https://github.com/m5stack/M5Unit-DISTANCE)
-  - UnitUltraSonicI2C
-  - UnitUltraSonicIO
-- [M5Unit-INFRARED](https://github.com/m5stack/M5Unit-INFRARED)
-  - UnitTmosPIR
-- [M5Unit-CRYPTO](https://github.com/m5stack/M5Unit-CRYPTO)
-  - UnitID
-- [M5Unit-TUBE](https://github.com/m5stack/M5Unit-TUBE)
-  - UnitTubePressure
-- [M5Unit-RF433](https://github.com/m5stack/M5Unit-RF433)
-  - UnitRF433T
-  - UnitRF433R
-- [M5Unit-DDS](https://github.com/m5stack/M5Unit-DDS/)
-  - UnitDDS
-- [M5Unit-FINGER](https://github.com/m5stack/M5Unit-FINGER)
-  - UnitFinger
-  - HatFinger
-  - UnitFinger2
+- [M5Unit-ENV](https://github.com/m5stack/M5Unit-ENV) (v1.3.1)
+  - UnitCO2 (U103)
+  - UnitCO2L (U104)
+  - UnitENVIII (U001-C)
+  - UnitENVIV (U001-D)
+  - UnitENVPro (U169)
+  - UnitTVOC (U088)
+- [M5Unit-METER](https://github.com/m5stack/M5Unit-METER) (v0.3.0)
+  - UnitAmeter (U086)
+  - UnitVmeter (U087)
+  - UnitKmeterISO (U133-V11)
+  - UnitDualKmeter (M127)
+  - UnitINA226-10A (U200)
+  - UnitINA226-1A (U200-1A)
+- [M5Unit-HUB](https://github.com/m5stack/M5Unit-HUB) (v0.3.1)
+  - UnitPaHub2 (U040-B)
+  - UnitPbHub (U041-B)
+- [M5Unit-GESTURE](https://github.com/m5stack/M5Unit-GESTURE) (v0.2.0)
+  - UnitGesture (U127)
+- [M5Unit-HEART](https://github.com/m5stack/M5Unit-HEART) (v0.2.1)
+  - UnitHeart (U029)
+  - HatHeart (U118)
+- [M5Unit-TOF](https://github.com/m5stack/M5Unit-TOF) (v0.2.1)
+  - UnitToF (U010)
+  - UnitToF4M (U172)
+  - HatToF (U072)
+  - UnitToF90 (U196)
+- [M5Unit-WEIGHT](https://github.com/m5stack/M5Unit-WEIGHT) (v0.1.1)
+  - UnitWeightI2C (U180)
+  - UnitMiniScales (U177)
+- [M5Unit-ANADIG](https://github.com/m5stack/M5Unit-ANADIG) (v0.3.0)
+  - UnitADC v1.1 (U013-V11)
+  - UnitDAC (U012)
+  - UnitDAC2 (U012-B)
+  - HatADC (U069)
+  - HatADC v1.1 (U069-V11)
+  - HatDAC2 (U068-B)
+- [M5Unit-COLOR](https://github.com/m5stack/M5Unit-COLOR) (v0.1.1)
+  - UnitColor (U009)
+- [M5Unit-THERMO](https://github.com/m5stack/M5Unit-THERMO) (v0.3.1)
+  - UnitNCIR (U028)
+  - UnitNCIR2 (U150)
+  - UnitThermal2 (U149)
+- [M5Unit-EXTIO](https://github.com/m5stack/M5Unit-EXTIO) (v0.1.1)
+  - UnitExtIO2 (U011-B)
+- [M5Unit-DISTANCE](https://github.com/m5stack/M5Unit-DISTANCE) (v0.2.1)
+  - UnitUltraSonicI2C (U098-B1)
+  - UnitUltraSonicIO (U098-B2)
+- [M5Unit-INFRARED](https://github.com/m5stack/M5Unit-INFRARED) (v0.1.1)
+  - UnitTmosPIR (U185)
+- [M5Unit-CRYPTO](https://github.com/m5stack/M5Unit-CRYPTO) (v0.1.0)
+  - UnitID (U124)
+- [M5Unit-TUBE](https://github.com/m5stack/M5Unit-TUBE) (v0.0.2)
+  - UnitTubePressure (U130)
+- [M5Unit-RF433](https://github.com/m5stack/M5Unit-RF433) (v0.0.1)
+  - UnitRF433T (U114)
+  - UnitRF433R (U113)
+- [M5Unit-DDS](https://github.com/m5stack/M5Unit-DDS) (v0.1.0)
+  - UnitDDS (U105)
+- [M5Unit-FINGER](https://github.com/m5stack/M5Unit-FINGER) (v0.0.1)
+  - UnitFinger (U008)
+  - HatFinger (U074)
+  - UnitFinger2 (U203)
+- [M5Unit-KEYBOARD](https://github.com/m5stack/M5Unit-KEYBOARD) (v0.0.1)
+  - UnitCardKB (U035-B)
+  - UnitFacesQWERTY (A003)
+  - UnitCardKB2 (U215)
 
 Other units will be added after they are developed and tested.
 
@@ -105,5 +109,4 @@ Other devices will be added after confirmation of operation.
 
 It should work on other devices as well, but we haven't finished testing all combinations yet.  
 If you encounter any issues with specific combinations, please create an [ISSUE](https://github.com/m5stack/M5UnitUnified/issues).
-
 
