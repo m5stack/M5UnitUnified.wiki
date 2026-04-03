@@ -1,6 +1,12 @@
 ## Note: The link is posted, but it is 404 because it is unpublished
 
+### Need check
+- [M5Unit-ENV](https://github.com/m5stack/M5Unit-ENV)
+  - [PR](https://github.com/m5stack/M5Unit-ENV/pull/37)
+- [M5Unit-DDS](https://github.com/m5stack/M5Unit-DDS)
+  - [PR](https://github.com/m5stack/M5Unit-DDS/pull/2)
 
+### Currently being revised
 - [M5Unit-RGB](https://github.com/m5stack/M5Unit-RGB)
   - UnitRGB
   - UnitRGBLED15,29,72,144,288
@@ -23,3 +29,5 @@
   - UnitRS485
   - HatRS485
   - AtomicRS485Base
+
+### Under development
