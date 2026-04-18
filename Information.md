@@ -71,6 +71,8 @@
   - UnitCardKB (U035-B)
   - UnitFacesQWERTY (A003)
   - UnitCardKB2 (U215)
+- [M5Unit-NFC (0.0.2)](https://github.com/m5stack/M5Unit-NFC)
+  - UnitNFC (U216)
 
 Other units will be added after they are developed and tested.
 

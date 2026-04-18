@@ -12,7 +12,6 @@
   - HatRS485
   - AtomicRS485Base
 - [M5Unit-NFC](https://githubcom/m5stack/M5Unit-NFC) 
-  - UnitNFC
   - Cap1101
 - [M5Unit-RFID](https://github.com/m5stack/M5Unit-RFID) **depends on M5Unit-NFC**
   - UnitRFID2
