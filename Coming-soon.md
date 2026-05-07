@@ -5,12 +5,6 @@
   - UnitRFID2
 
 ### Need check
-- [M5Unit-ENV](https://github.com/m5stack/M5Unit-ENV)
-  - [PR](https://github.com/m5stack/M5Unit-ENV/pull/37)
-- [M5Unit-DDS](https://github.com/m5stack/M5Unit-DDS)
-  - [PR](https://github.com/m5stack/M5Unit-DDS/pull/2)
-- [M5Unit-RTC](https://github.com/m5stack/M5Unit-RTC)
-  - [PR](https://github.com/m5stack/M5Unit-RTC/pull/5)
 - [M5Unit-RS485](https://github.com/m5stack/M5Unit-RS485)
   - UnitRS485
   - HatRS485

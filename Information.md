@@ -1,13 +1,15 @@
 # Supported (Operation confirmed)
 ## Units
 
-- [M5Unit-ENV (1.3.1)](https://github.com/m5stack/M5Unit-ENV)
+- [M5Unit-ENV (1.4.0)](https://github.com/m5stack/M5Unit-ENV)
   - UnitCO2 (U103)
   - UnitCO2L (U104)
   - UnitENVIII (U001-C)
   - UnitENVIV (U001-D)
   - UnitENVPro (U169)
   - UnitTVOC (U088)
+  - HatENVIII (U053-D)
+  - HatYun (U070)
 - [M5Unit-METER (0.3.0)](https://github.com/m5stack/M5Unit-METER)
   - UnitAmeter (U086)
   - UnitVmeter (U087)
@@ -60,7 +62,7 @@
 - [M5Unit-RF433 (0.1.0)](https://github.com/m5stack/M5Unit-RF433)
   - UnitRF433T (U114)
   - UnitRF433R (U113)
-- [M5Unit-DDS (0.1.0)](https://github.com/m5stack/M5Unit-DDS)
+- [M5Unit-DDS (0.1.1)](https://github.com/m5stack/M5Unit-DDS)
   - UnitDDS (U105)
 - [M5Unit-FINGER (0.1.0)](https://github.com/m5stack/M5Unit-FINGER)
   - UnitFinger (U008)
@@ -73,6 +75,8 @@
   - UnitCardKB2 (U215)
 - [M5Unit-NFC (0.0.2)](https://github.com/m5stack/M5Unit-NFC)
   - UnitNFC (U216)
+- [M5Unit-RTC (0.1.0)](https://github.com/m5stack/M5Unit-RTC)
+  - UnitRTC (U126)
 
 Other units will be added after they are developed and tested.
 
