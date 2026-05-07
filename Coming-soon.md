@@ -29,9 +29,10 @@
   - UnitDualButton
   - UnitButton
   - UnitKey
-- M5Unit-LIGHT
+- [M5Unit-LIGHT](https://github.com/m5stack/M5Unit-LIGHT)
   - UnitDLight
   - UnitLight
+- [M5Unit-FLASHLIGHT](https://github.com/m5stack/M5Unit-FLASHLIGHT)
   - UnitFlashLight
 
 
