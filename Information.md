@@ -81,6 +81,8 @@
   - UnitNFC (U216)
 - [M5Unit-RTC (0.1.0)](https://github.com/m5stack/M5Unit-RTC)
   - UnitRTC (U126)
+- [M5Unit-RFID (0.0.2)](https://github.com/m5stack/M5Unit-RFID)
+  - UnitRFID2 (U031-B)
 
 Other units will be added after they are developed and tested.
 
