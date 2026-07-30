@@ -1,7 +1,7 @@
 # Supported (Operation confirmed)
 ## Units
 
-- [M5Unit-ENV (1.5.0)](https://github.com/m5stack/M5Unit-ENV)
+- [M5Unit-ENV (1.6.0)](https://github.com/m5stack/M5Unit-ENV)
   - UnitCO2 (U103)
   - UnitCO2L (U104)
   - UnitENVIII (U001-C)
@@ -86,6 +86,26 @@
   - UnitRTC (U126)
 - [M5Unit-RFID (0.1.0)](https://github.com/m5stack/M5Unit-RFID)
   - UnitRFID2 (U031-B)
+- [M5Unit-RGB (0.0.1)](https://github.com/m5stack/M5Unit-RGB)
+  - UnitRGB (U003)
+  - UnitRGBLED15/29/72/144/288 (A035/A035-B/A035-C/A035-D/A035-E)
+  - UnitHex (A045)
+  - UnitNeoHex (A045-B)
+  - UnitRGBLEDStrip30/60/120/300 (A093)
+  - UnitNeco (U163)
+  - UnitPuzzle (U193)
+  - UnitAtomMatrixRGB (C008-B)
+  - HatNeoFlash (U071)
+- [M5Unit-RS485 (0.0.1)](https://github.com/m5stack/M5Unit-RS485)
+  - UnitRS485 (U034)
+  - HatRS485 (U067)
+  - AtomicRS485Base (A131)
+- [M5Unit-LIGHT (0.0.1)](https://github.com/m5stack/M5Unit-LIGHT)
+  - UnitDLight (U136)
+  - HatDLight (U134)
+  - UnitLight (U021)
+- [M5Unit-FLASHLIGHT (0.0.1)](https://github.com/m5stack/M5Unit-FLASHLIGHT)
+  - UnitFlashLight (U152)
 
 Other units will be added after they are developed and tested.
 
