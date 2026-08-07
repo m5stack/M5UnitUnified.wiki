@@ -1,7 +1,7 @@
 # Supported (Operation confirmed)
 ## Units
 
-- [M5Unit-ENV (1.6.0)](https://github.com/m5stack/M5Unit-ENV)
+- [M5Unit-ENV (1.7.1)](https://github.com/m5stack/M5Unit-ENV)
   - UnitCO2 (U103)
   - UnitCO2L (U104)
   - UnitENVIII (U001-C)
@@ -86,7 +86,7 @@
   - UnitRTC (U126)
 - [M5Unit-RFID (0.1.0)](https://github.com/m5stack/M5Unit-RFID)
   - UnitRFID2 (U031-B)
-- [M5Unit-RGB (0.0.1)](https://github.com/m5stack/M5Unit-RGB)
+- [M5Unit-RGB (0.0.2)](https://github.com/m5stack/M5Unit-RGB)
   - UnitRGB (U003)
   - UnitRGBLED15/29/72/144/288 (A035/A035-B/A035-C/A035-D/A035-E)
   - UnitHex (A045)
