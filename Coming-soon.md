@@ -12,6 +12,14 @@
   - UnitDualButton
   - UnitButton
   - UnitKey
+- [M5Unit-IMU](https://github.com/m5stack/M5Unit-IMU) **depends M5Unit-ENV**
+  - UnitMiniIMU
+  - UnitMiniIMUPro
+  - UnitDoF6
+  - UnitDoF9
+  - UnitDoF10
+  - UnitBMM350
+  - BuiltinIMU
 
 
 
