@@ -19,7 +19,7 @@
   - UnitDualKmeter (M127)
   - UnitINA226-10A (U200)
   - UnitINA226-1A (U200-1A)
-- [M5Unit-HUB (0.3.1)](https://github.com/m5stack/M5Unit-HUB)
+- [M5Unit-HUB (0.4.0)](https://github.com/m5stack/M5Unit-HUB)
   - UnitPaHub2 (U040-B)
   - UnitPaHub2 v2.1 (U040-B-V21)
   - UnitPbHub (U041-B)
