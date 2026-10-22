@@ -110,6 +110,14 @@
   - UnitLight (U021)
 - [M5Unit-FLASHLIGHT (0.0.2)](https://github.com/m5stack/M5Unit-FLASHLIGHT)
   - UnitFlashLight (U152)
+- [M5Unit-IMU (0.0.1)](https://github.com/m5stack/M5Unit-IMU)
+  - UnitMiniIMU (U095)
+  - UnitMiniIMUPro (U171)
+  - UnitDoF6 (U228)
+  - UnitDoF9 (U229)
+  - UnitDoF10 (U230)
+  - UnitBMM350 (U231)
+  - Built-in IMUs of M5Stack boards
 
 Other units will be added after they are developed and tested.
 
