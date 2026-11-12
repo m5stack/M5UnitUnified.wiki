@@ -1,7 +1,7 @@
 # Supported (Operation confirmed)
 ## Units
 
-- [M5Unit-ENV (1.7.3)](https://github.com/m5stack/M5Unit-ENV)
+- [M5Unit-ENV (1.7.4)](https://github.com/m5stack/M5Unit-ENV)
   - UnitCO2 (U103)
   - UnitCO2L (U104)
   - UnitENVIII (U001-C)
