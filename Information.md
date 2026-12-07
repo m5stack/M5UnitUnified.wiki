@@ -149,6 +149,7 @@ See also https://docs.m5stack.com/en/products
     - [Cardputer](https://docs.m5stack.com/en/core/Cardputer)
     - [Cardputer-Adv](https://docs.m5stack.com/en/core/Cardputer%20Adv)
     - [Tab5](https://docs.m5stack.com/en/core/Tab5)
+    - [ToughC5](https://docs.m5stack.com/en/core/ToughC5)
 - STICK	
     - [StickC-Plus](https://docs.m5stack.com/en/core/m5stickc_plus)
     - [StickC-Plus2](https://docs.m5stack.com/en/core/M5StickC%20PLUS2)
