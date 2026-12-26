@@ -155,6 +155,7 @@ See also https://docs.m5stack.com/en/products
     - [CoreMatrix](https://docs.m5stack.com/en/core/CoreMatrix)
 - STICK	
     - [StickC-Plus](https://docs.m5stack.com/en/core/m5stickc_plus)
+        - [StickC-Plus SE](https://docs.m5stack.com/en/core/StickC-Plus_SE)
     - [StickC-Plus2](https://docs.m5stack.com/en/core/M5StickC%20PLUS2)
     - [StickS3](https://docs.m5stack.com/en/core/StickS3)
     - [Arduino Nesso N1](https://docs.m5stack.com/en/core/Arduino_Nesso_N1)
